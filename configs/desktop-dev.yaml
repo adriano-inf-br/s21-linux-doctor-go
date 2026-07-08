@@ -1,0 +1,6 @@
+profile: desktop-dev
+expected:
+  i386: allowed
+  ufw: optional
+  ssh_server: optional
+  pnpm: recommended
